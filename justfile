@@ -18,7 +18,7 @@ debug:
 # Rebuild and Switch NixOS
 rebuild:
   @nh os switch . --ask
-  @if [ "$HOSTNAME" == "nixwsl" ]; then just wezterm; fi
+  @if [ "$HOSTNAME" == "wsljfrs" ]; then just wezterm; fi
 
 # Run GC and optmise Nix Store
 clean:

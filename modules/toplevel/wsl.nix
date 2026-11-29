@@ -41,7 +41,7 @@
       ...
     }:
     let
-      # Copy only the patched script so nixwsl doesn't retain the wezterm GUI closure.
+      # Copy only the patched script so WSL hosts don't retain the wezterm GUI closure.
       shellIntegration = pkgs.runCommand "wezterm-shell-integration" { } ''
         install -Dm644 ${pkgs.wezterm}/etc/profile.d/wezterm.sh -t $out/etc/profile.d
       '';
