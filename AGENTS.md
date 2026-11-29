@@ -79,7 +79,6 @@
 - Use `lib.mkOption` for options with proper types and descriptions
 - Keep host definitions in `hosts/${hostname}/${hostname}.nix`
 - Hardware-specific configs go in `hosts/${hostname}/_filesystem.nix` or use facter
-- WSL-specific: Note that `just rebuild` copies wezterm config to Windows
 - User info is centralized in `modules/meta/user.nix`
 - Split large program configs into subdirectories (e.g., `modules/programs/<program>/`)
 - Package derivations: Reusable custom packages in `modules/packages/` export to both `packages.<name>` and `overlayAttrs.<name>` in `perSystem`; system-dependent wrappers (such as Espanso requiring `config.security.wrapperDir`) are instantiated directly inside the NixOS module via `callPackage`
@@ -90,7 +89,6 @@
 
 ## Special Notes
 
-- **WSL**: After rebuild on nixWSL, wezterm.lua is automatically copied to Windows user directory
 - **Neovim**: Managed via nixCats, configuration in `modules/nvim/`, queries in `modules/nvim/queries/`
 - **nixos-facter**: Used for hardware detection (see `facter.json` in host directories)
 - **CI/CD**: GitHub Actions builds and caches on every push
