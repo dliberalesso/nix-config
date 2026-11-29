@@ -24,7 +24,7 @@ A modular, reproducible NixOS configuration managing multiple systems with share
 ## 🖥️ Hosts
 
 - **nixavell** - Main laptop with the current Niri-based desktop environment
-- **nixwsl** - Minimal WSL2 development environment
+- **wsljfrs** - Minimal WSL2 development environment on the JFRS work laptop
 
 ## 🛠️ Tech Stack
 
