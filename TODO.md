@@ -9,7 +9,6 @@
 
 ## Windows (rivendell)
 
-- [ ] Rename the Avell Windows computer from `winvendell` to `rivendell` (needs a reboot).
 - [ ] Move the `winbaseline` scripts into `windows/` in this repo, with the vendored Win11Debloat files pinned by hash.
 - [ ] The legacy "Windows Subsystem for Linux" optional component was enabled by the first bootstrap run; the Store WSL does not need it. Disable it if it causes trouble.
 - [ ] Secure Boot is off in firmware (dual boot with `mithlond`) and BitLocker is off. Revisit both after retiring `mithlond`.
