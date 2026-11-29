@@ -5,6 +5,7 @@
 {
   unify.modules.wsl.nixos =
     {
+      config,
       hostConfig,
       lib,
       ...
@@ -14,7 +15,7 @@
         inputs.nixos-wsl.nixosModules.wsl
       ];
 
-      hardware.graphics.enable = lib.mkForce false;
+      hardware.graphics.enable = lib.mkForce config.wsl.useWindowsDriver;
 
       users.users.${hostConfig.user.username}.linger = true;
 

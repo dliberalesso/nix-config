@@ -4,7 +4,7 @@
 
     hardware.nvidia-container-toolkit = {
       enable = true;
-      mount-nvidia-executables = true;
+      mount-nvidia-executables = false;
       suppressNvidiaDriverAssertion = true;
     };
   };
