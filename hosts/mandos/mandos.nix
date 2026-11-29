@@ -5,7 +5,7 @@
 let
   unifyModules = config.unify.modules;
 
-  hostName = "wsljfrs";
+  hostName = "mandos";
 in
 {
   unify.hosts.nixos.${hostName} =
