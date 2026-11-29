@@ -11,7 +11,7 @@
 
 ## Consumers
 
-- **`laptop` profile hosts**: Groups physical machine capabilities (`hosts/nixavell/nixavell.nix`)
+- **`laptop` profile hosts**: Groups physical machine capabilities (`hosts/mithlond/mithlond.nix`)
 - **`facter` profile hosts**: Ingests auto-detected hardware facts from `hosts/<host>/facter.json`
 
 ## Module Structure
