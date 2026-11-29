@@ -71,7 +71,7 @@ in
 ## Architectural Boundaries
 
 - **NO host-specific machine details here**: disks, partition layouts, and facter dumps stay in `hosts/`
-- **TREAT profiles as capabilities, not host aliases**: `laptop` is a hardware capability, not an alias for `nixavell`
+- **TREAT profiles as capabilities, not host aliases**: `laptop` is a hardware capability, not an alias for `mithlond`
 - **KEEP `gui.nix` DESKTOP-AGNOSTIC**: desktop applications live in `gui`; compositor specifics live in session profiles
 
 <important if="you are adding a new reusable module to this layer">

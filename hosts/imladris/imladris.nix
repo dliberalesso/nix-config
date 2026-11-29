@@ -5,7 +5,7 @@
 let
   unifyModules = config.unify.modules;
 
-  hostName = "wslavell";
+  hostName = "imladris";
 in
 {
   unify.hosts.nixos.${hostName} =
