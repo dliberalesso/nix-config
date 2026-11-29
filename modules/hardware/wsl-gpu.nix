@@ -1,11 +1,15 @@
 {
-  unify.modules.wsl-gpu.nixos = {
-    wsl.useWindowsDriver = true;
+  unify.modules.wsl-gpu.nixos =
+    { config, ... }:
+    {
+      wsl.useWindowsDriver = true;
 
-    hardware.nvidia-container-toolkit = {
-      enable = true;
-      mount-nvidia-executables = false;
-      suppressNvidiaDriverAssertion = true;
+      programs.nix-ld.libraries = [ config.wsl.wslLib ];
+
+      hardware.nvidia-container-toolkit = {
+        enable = true;
+        mount-nvidia-executables = false;
+        suppressNvidiaDriverAssertion = true;
+      };
     };
-  };
 }
