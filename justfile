@@ -18,7 +18,6 @@ debug:
 # Rebuild and Switch NixOS
 rebuild:
   @nh os switch . --ask
-  @if [ "$HOSTNAME" == "nixwsl" ]; then just wezterm; fi
 
 # Run GC and optmise Nix Store
 clean:
@@ -44,9 +43,3 @@ reboot:
 # Poweroff the system
 poweroff:
   @sudo poweroff
-
-[private]
-wezterm:
-  #!/usr/bin/env sh
-  config_dir="{{justfile_directory()}}/modules/programs/wezterm"
-  cp "$config_dir/wezterm.lua" /mnt/c/Users/dli50/.wezterm.lua

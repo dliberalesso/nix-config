@@ -5,7 +5,7 @@
 let
   unifyModules = config.unify.modules;
 
-  hostName = "nixwsl";
+  hostName = "imladris";
 in
 {
   unify.hosts.nixos.${hostName} =
@@ -19,10 +19,12 @@ in
     {
       modules = with unifyModules; [
         podman
+        rex
         wsl
+        wsl-gpu
       ];
 
-      signingKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAHhLqJ4I7F3MPh+yv01+3AIlAhrMCuFm1kMi0DXYJNK jfrs\\dli50@HP-BRJ514R324";
+      signingKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJhXhuz4MeC3B8SpN0aF/wBp/dNjj0Nlla27exsu9hxS dli50@imladris";
 
       nixos.nixpkgs.hostPlatform.system = "x86_64-linux";
 

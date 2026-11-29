@@ -23,8 +23,9 @@ A modular, reproducible NixOS configuration managing multiple systems with share
 
 ## 🖥️ Hosts
 
-- **nixavell** - Main laptop with the current Niri-based desktop environment
-- **nixwsl** - Minimal WSL2 development environment
+- **mithlond** - NixOS on the Avell laptop with the current Niri-based desktop environment (to be retired)
+- **mandos** - Minimal WSL2 development environment on the JFRS work laptop
+- **imladris** - WSL2 development environment on the Avell laptop (Windows host `rivendell`), with CUDA passthrough and Rex
 
 ## 🛠️ Tech Stack
 
