@@ -115,7 +115,7 @@ jobs:
           primary-key: nix-${{ runner.os }}-${{ hashFiles('**/*.nix', 'flake.lock') }}
 
       - name: "Installing Cachix"
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: dliberalesso
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
@@ -158,7 +158,7 @@ jobs:
           primary-key: nix-${{ runner.os }}-${{ hashFiles('**/*.nix', 'flake.lock') }}
 
       - name: "Installing Cachix"
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: dliberalesso
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
@@ -207,7 +207,7 @@ jobs:
           primary-key: nix-${{ runner.os }}-${{ hashFiles('**/*.nix', 'flake.lock') }}
 
       - name: "Installing Cachix"
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: dliberalesso
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
