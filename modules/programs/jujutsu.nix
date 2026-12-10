@@ -32,7 +32,7 @@
 
           TO=$(jj log --no-graph -r "@" -T "commit_id")
 
-          pre-commit run --from="$FROM" --to="$TO" "$@"
+          prek run --from-ref="$FROM" --to-ref="$TO" "$@"
         '';
       };
 
