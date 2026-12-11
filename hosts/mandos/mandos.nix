@@ -19,6 +19,7 @@ in
     {
       modules = with unifyModules; [
         podman
+        rex
         wsl
       ];
 
