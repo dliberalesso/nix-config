@@ -5,7 +5,7 @@
 let
   unifyModules = config.unify.modules;
 
-  hostName = "nixwsl";
+  hostName = "mandos";
 in
 {
   unify.hosts.nixos.${hostName} =
@@ -19,6 +19,7 @@ in
     {
       modules = with unifyModules; [
         podman
+        rex
         wsl
       ];
 
