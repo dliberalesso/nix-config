@@ -5,6 +5,7 @@
 {
   unify.modules.wsl.nixos =
     {
+      config,
       hostConfig,
       lib,
       ...
@@ -14,7 +15,7 @@
         inputs.nixos-wsl.nixosModules.wsl
       ];
 
-      hardware.graphics.enable = lib.mkForce false;
+      hardware.graphics.enable = lib.mkForce config.wsl.useWindowsDriver;
 
       users.users.${hostConfig.user.username}.linger = true;
 
@@ -33,22 +34,22 @@
       };
     };
 
-  unify.modules.wsl.home =
-    {
-      config,
-      lib,
-      pkgs,
-      ...
-    }:
-    let
-      # Copy only the patched script so nixwsl doesn't retain the wezterm GUI closure.
-      shellIntegration = pkgs.runCommand "wezterm-shell-integration" { } ''
-        install -Dm644 ${pkgs.wezterm}/etc/profile.d/wezterm.sh -t $out/etc/profile.d
-      '';
-    in
-    {
-      programs.zsh.initContent = lib.mkIf config.programs.zsh.enable ''
-        source "${shellIntegration}/etc/profile.d/wezterm.sh"
-      '';
-    };
+  # unify.modules.wsl.home =
+  #   {
+  #     config,
+  #     lib,
+  #     pkgs,
+  #     ...
+  #   }:
+  #   let
+  #     # Copy only the patched script so WSL hosts don't retain the wezterm GUI closure.
+  #     shellIntegration = pkgs.runCommand "wezterm-shell-integration" { } ''
+  #       install -Dm644 ${pkgs.wezterm}/etc/profile.d/wezterm.sh -t $out/etc/profile.d
+  #     '';
+  #   in
+  #   {
+  #     programs.zsh.initContent = lib.mkIf config.programs.zsh.enable ''
+  #       source "${shellIntegration}/etc/profile.d/wezterm.sh"
+  #     '';
+  #   };
 }
