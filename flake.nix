@@ -75,6 +75,11 @@
 
     import-tree.url = "github:denful/import-tree";
 
+    leaf = {
+      url = "github:DeepanshuMishraa/leaf";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     llm-agents = {
       url = "github:numtide/llm-agents.nix";
       inputs = {

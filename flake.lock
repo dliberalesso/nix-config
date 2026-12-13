@@ -158,6 +158,26 @@
         "type": "github"
       }
     },
+    "leaf": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797184331,
+        "narHash": "sha256-fRJmQUvcpkvNju0ZGCgBPhNgXkOYKvR7zu8DmEJ97Z4=",
+        "owner": "DeepanshuMishraa",
+        "repo": "leaf",
+        "rev": "4cced144c8aa9d847c0d145b34db89f35965f631",
+        "type": "github"
+      },
+      "original": {
+        "owner": "DeepanshuMishraa",
+        "repo": "leaf",
+        "type": "github"
+      }
+    },
     "llm-agents": {
       "inputs": {
         "bun2nix": [
@@ -321,6 +341,7 @@
         "git-hooks": "git-hooks",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
+        "leaf": "leaf",
         "llm-agents": "llm-agents",
         "make-shell": "make-shell",
         "nix-index-database": "nix-index-database",
